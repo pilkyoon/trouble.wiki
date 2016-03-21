@@ -1,3 +1,3 @@
 Welcome to the trouble wiki!
-{code:xml}
-{code}
+
+int a = 0;
